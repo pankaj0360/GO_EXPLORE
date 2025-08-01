@@ -71,7 +71,7 @@ app.use(companyRoutes);
 app.use("/listings",listingRoutes);
 app.use("/listings/:id/reviews", reviewRoutes);
 app.use('/', userRoutes);
-const port = 3000;
+const port = process.env.PORT;
 
 // Catch-all for unmatched routes (404)
 app.all('*', (req, res, next) => {
