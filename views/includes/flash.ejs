@@ -1,0 +1,33 @@
+<style>
+    .flash-msg {
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.flash-msg.hide {
+  opacity: 0;
+}
+
+</style>
+<% if (success.length > 0) { %>
+    <div class="alert alert-success alert-dismissible fade show col-6 offset-3 flash-msg" role="alert">
+        <%= success %>
+        <button type="button" class="btn-close " data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+<% } %>
+
+<% if (error.length > 0) { %>
+    <div class="alert alert-danger alert-dismissible fade show col-6 offset-3 flash-msg" role="alert">
+        <%= error %>
+        <button type="button" class="btn-close " data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+<% } %>
+<script>
+  setTimeout(() => {
+  const flashMessages = document.querySelectorAll('.flash-msg');
+  flashMessages.forEach(msg => {
+    msg.classList.add('hide');
+    setTimeout(() => msg.remove(), 500);
+  });
+}, 3000); // after 3 seconds
+</script>

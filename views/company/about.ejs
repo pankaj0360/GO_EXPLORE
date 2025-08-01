@@ -1,0 +1,41 @@
+<% layout('/layouts/boilerplate.ejs') %>
+  <!-- Hero Section -->
+  <section class="bg-dark text-white text-center p-5">
+    <h1>Welcome to Go Explore</h1>
+    <p>Your trusted partner for unforgettable stays</p>
+  </section>
+
+  <!-- About Section -->
+  <div class="container my-5">
+    <h2>About Us</h2>
+    <p><%= company.about %></p>
+
+    <h2>Our Mission</h2>
+    <p><%= company.mission %></p>
+
+    <h2>Company Stats</h2>
+    <div class="row text-center">
+      <% company.stats.forEach(stat => { %>
+        <div class="col-md-4">
+          <h3><%= stat.value %></h3>
+          <p><%= stat.label %></p>
+        </div>
+      <% }); %>
+    </div>
+
+    <h2 class="mt-5">Meet Our Team</h2>
+    <div class="row">
+      <% company.team.forEach(member => { %>
+        <div class="col-md-3 text-center mb-4">
+          <img src="/images/team/<%= member.image %>" class="rounded-circle mb-2" width="120" height="120">
+          <h5><%= member.name %></h5>
+          <p><%= member.role %></p>
+        </div>
+      <% }); %>
+    </div>
+
+    <h2>Contact Us</h2>
+    <p>Email: <%= company.contact.email %></p>
+    <p>Phone: <%= company.contact.phone %></p>
+    <p>Address: <%= company.contact.address %></p>
+  </div>

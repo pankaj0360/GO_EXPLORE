@@ -1,0 +1,76 @@
+<% layout('/layouts/boilerplate.ejs') %>
+<div class="row mt-3 mb-3">
+    <div class="col-8 offset-2">
+    <h2>Create a New Listing</h2>
+    
+    <form action="/listings" method="POST" class=" needs-validation" novalidate enctype ="multipart/form-data">
+        <div class="mb-3">
+             <label for="title" class="form-label">Title:</label>
+            <input type="text" name="listing[title]" id="title"  placeholder="Add a catchy title" class="form-control " required >
+             <div  class="valid-feedback">
+             look good.
+            </div>
+        </div>
+       
+        <div class="mb-3">
+            <label for="description" class="form-label">Description:</label>
+            <textarea name="listing[description]" id="description" class="form-control " required></textarea>
+            <div id="description" class="invalid-feedback">
+                Please provide a short description.
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="image" class="form-label" >Uploade Image:</label>
+            <input type="file" name="listing[image]" id="image"  class="form-control" required >
+
+        </div>
+         <div class="mb-3">
+                    <label for="tag" class="form-label">Category</label>
+                    <select class="form-select" id="tag" name="listing[tag]" required>
+                      <option selected disabled value="">Select a category</option>
+                      <option value="Room">Room</option>
+                      <option value="Iconic citie">Iconic citie</option>
+                      <option value="Mountain">Mountain</option>
+                      <option value="Castle">Castle</option>
+                      <option value="Amazing pool">Amazing pool</option>
+                      <option value="Camping">Camping</option>
+                      <option value="Farm">Farm</option>
+                      <option value="Arctic">Arctic</option>
+                      <option value="Dome">Dome</option>
+                      <option value="Boat">Boat</option>
+                    </select>
+                    <div class="invalid-feedback">
+                      Please select a valid category.
+                    </div>
+        </div>
+        <div class="row">
+        <div class="mb-3 col-md-4">
+            <label for="price" class="form-label">Price:</label>
+            <input type="number" name="listing[price]" id="price" placeholder="Sample &nbsp;₹1,000" class="form-control " min="0" required>
+            <div id="price" class="invalid-feedback">
+             Please provide a valid Price.
+            </div>
+        </div>
+        
+        <div class="mb-3 col-md-8">
+            <label for="country" class="form-label">Country:</label>
+            <input type="text" name="listing[country]" id="country" class="form-control " placeholder="India,America" required>
+            <div id="country" class="invalid-feedback">
+             Please provide a country.
+            </div>
+        </div>
+        
+        </div>
+        <div class="mb-3">
+            <label for="location" class="form-label">Location:</label>
+            <input type="text" name="listing[location]" id="location" class="form-control " placeholder="Mumbai,New York" required>
+            <div id="location" class="invalid-feedback">
+             Please provide a location.
+            </div>
+        </div>
+        
+        <br>
+        <button type="submit" class="btn btn-dark edit-btn">Add</button>
+    </form>
+</div>
+</div>

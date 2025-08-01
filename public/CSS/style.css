@@ -1,0 +1,344 @@
+body{
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+   flex: 1;
+}
+
+/* Navbar styles */
+.navbar{
+    background-color: white !important;
+    height: 5rem;
+}
+
+/* Style the button itself */
+ .navbar-1st {
+  padding: 0;
+  border-radius: 50% !important;
+  border: 0.5px !important;
+  background: transparent;
+  /* outline: none !important; */
+  box-shadow: none !important;
+  display: none !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+.navbar-2nd {
+    padding: 0;
+  border-radius: 50% !important;
+  border: 0.5px !important;
+  background: transparent;
+  /* outline: none !important; */
+  box-shadow: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Style the profile image */
+.navbar-2nd img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;       /* Make it circular */
+  object-fit: cover;        /* Crop image properly inside the circle */
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+.navbar-1st img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;       /* Make it circular */
+  object-fit: cover;        /* Crop image properly inside the circle */
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+.sec1{
+    display: none !important;
+}
+.brand{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo-img  {
+    height: 80px;
+    width: 80px;
+    margin-top: -12px;
+    margin-left: 5px;
+}
+.nav-link{
+    color: #000000 !important; /* Bootstrap primary color */
+}
+.search-btn{
+    background-color:#00A9A7 !important; /* Bootstrap primary color */
+    color: white !important;
+    border-radius: 20px !important;
+    padding: 0.2rem 1.2rem !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+.search-btn:hover{
+    background-color:#00A9A7 !important; /* Darker shade for hover effect */
+    color: white !important;
+    border: none !important;
+}
+.search-input{
+    border-radius: 20px !important;
+    padding: 0.2rem 1.5rem !important;
+    border: 1px solid #ced4da !important; /* Bootstrap secondary color */
+}
+.search-input::placeholder{
+    font-size: 15px !important;
+    text-align: center;
+    font-weight: bold;
+}
+.fa-magnifying-glass{
+    margin-right: 5px;
+}
+/* Footer styles */
+.f-info{
+    display: flex;
+    justify-content: center;
+    align-items: space-evenly;
+    text-align: center;
+    height: 8rem;
+    background-color: #d0d0d1;
+    flex-wrap: wrap;
+}
+.f-info-links a{
+    text-decoration: none;
+    color: #222222; 
+    margin-left: .5rem;
+}
+.f-info-links a:hover{
+    text-decoration: underline;
+}
+.f-info-social i {
+    margin-right: 1rem;
+     font-size: 1.4rem;
+}
+.f-info-social i:hover {
+    color: #00A9A7; /* Bootstrap primary color */
+}
+.f-info-social, .f-info-links, .f-info-company{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+/* CARDS */
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top{
+    border-radius: 1rem !important;
+    width: 100% !important;
+   object-fit: cover !important;  
+}
+.card-body{
+    padding: 0rem !important;
+}
+.listing-link{
+    text-decoration: none;
+}
+/* card effect */
+.card-img-overlay{
+    opacity: 0;
+    
+    box-shadow:
+      0 2px 4px rgba(0,0,0,0.20),
+      0 8px 20px rgba(0,0,0,0.28);
+}
+.card-img-overlay:hover {
+    opacity: 1;
+      box-shadow:
+      0 8px 32px rgba(0,0,0,0.9),
+      0 1.5px 12px rgba(0,0,0,0.15);
+    border-radius: 1rem; /* Optional: rounded corners */
+    transition: 0.4s ease, box-shadow 0.4s ease, padding 0.3s ease;
+    padding: 1.5rem;
+}
+/* new listing */
+.edit-btn{
+    background-color:#FF385C !important; ;
+    border: none !important;
+}
+/* show image */
+.show-img{
+    height: 55vh;  
+}
+.btns{
+    display: flex;
+}
+.show-card{
+    padding-left: 0;
+    padding-right: 0;
+}
+
+/* map */
+#map{
+    height: 400px;
+    width: 700px;
+    border: 0.1px solid rgba(0, 0, 0, 0.247);
+    border-radius: 10px;
+}
+/* css for review profile */
+
+.card-title  {
+    font-size: 1rem ;
+}
+.profile{
+    display: flex;
+    margin-top: 0.5rem;
+    
+}
+.profile img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;        /* Crop image properly inside the circle */
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+}
+    .filters {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    .filter{
+        text-align: center;
+        margin:0 1rem;
+        margin-top: 1.2rem;
+        opacity: 0.7;
+        border-bottom:transparent 3px solid;
+        
+    }
+    .filter a {
+        color: inherit;
+    }
+
+    .filter:hover {
+        opacity: 1;
+        cursor: pointer;
+        color: #00A9A7;
+        border-bottom:3px solid#00A9A7;
+    }
+    
+   
+    .active{
+        opacity: 1;
+        color:  #FF385C;
+        border-bottom:3px solid #FF385C;
+    }
+    .GST{
+        display: none;
+    }
+    .tex-toggle{
+        display: flex;
+        border-radius: 1rem;
+        border: 1.5px solid #000000;
+        height: 3.2rem;
+        padding: 1rem;
+        margin-left: 0.7rem;
+        display: flex;
+        align-items: center;
+        margin-top: 5px;
+    }
+    .filter-box a{
+        text-decoration: none ;
+        color: black;
+    }
+   .filter-box {
+    display: flex;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    /* Adjust to show exactly 8 items, assuming 110px width + 32px right margin */
+    width: calc(8 * 70px + 7 * 32px); /* 8 filters, 7 right margins */
+    scrollbar-width: none;   /* Firefox */
+    -ms-overflow-style: none;
+    }
+    .filter-box::-webkit-scrollbar {
+    display: none;           /* Chrome, Safari, Opera */
+    }
+
+    .fitler-container {
+        align-items: center;
+        display: flex;
+    }
+    .left-arrow{
+        padding: 3px 10px;
+        border: 1px solid transparent;
+        border-radius: 50%;
+    }
+    .right-arrow{
+        padding: 3px 10px;
+        border: 1px solid transparent;
+        border-radius: 50%;
+    }
+    .left-arrow:hover{
+        padding: 3px 10px;
+        background-color: rgba(187, 187, 187, 0.479);
+        border-radius: 50%;
+    }
+    .right-arrow:hover{
+        padding: 3px 10px;
+        background-color: rgba(187, 187, 187, 0.479);
+        border-radius: 50%;
+    }
+   
+@media (max-width: 576px) {
+    .logo-img{
+        height: 50px;
+        width: 50px;
+        margin-top: -9px;
+        margin-left: 3px;
+    }
+    .brand h1{
+        margin-top: 2.5px; font-size: 2rem
+    }
+    .show-img{
+        height: 25vh;
+    }
+
+    .filter-box {
+        width: calc(4 * 60px + 3 * 32px); /* 3 filters, 2 gaps */
+    }
+    .navbar-collapse{
+    background-color: white !important;
+
+    }
+    .navbar-nav{
+        margin-left: 1rem !important;
+        padding: 0.5rem !important;
+    }
+    .navbar-1st , .sec1{
+        display: flex !important;
+    }
+    .navbar-2nd, .sec2{
+        display: none !important;
+    }
+    
+    .card-review{
+        height: 120px !important;
+        width: 220px !important;
+        overflow: auto !important;
+    }
+    .profile img{
+        width: 20px;
+        height: 20px;
+    }
+    .ratingAndAuthor p{
+        width: 100%;
+    }
+    #map{
+        height: 200px;
+        width: 250px;
+    }
+    }
